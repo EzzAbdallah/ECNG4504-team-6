@@ -1,0 +1,43 @@
+digraph motion {
+    graph [fontname="DejaVu Sans", fontsize=11, nodesep=0.45, ranksep=0.55, pad=0.3, labeljust=l];   node  [fontname="DejaVu Sans", fontsize=10, shape=box, style="rounded,filled", fillcolor="#EEEDFE", color="#534AB7", penwidth=1.1];   edge  [fontname="DejaVu Sans", fontsize=8.5, color="#555555", arrowsize=0.7]; 
+  label="Level 2 - Motion FSM (one state function per loop() pass, non-blocking, 10 ms PD control)\n "; labelloc=t; fontsize=14;
+  rankdir=TB;
+  WAIT [label="WAIT_START\nmotors off\nwait for R / G + 2 s"];
+  LEAVE [label="LEAVE_START\ndrive straight\nuntil off the start circle"];
+  FOLLOW [label="FOLLOW_LINE\nPD line following\n(KP 18, KD 40, base 80)", fillcolor="#E1F5EE", color="#0F6E56"];
+  ADV [label="ADVANCE_NODE\ncreep 110 ms, record\nleft / straight / right exits"];
+  TURN [label="TURNING\nbrake, kick, pivot\nstop on centre sensor"];
+  EXIT [label="TURN_EXIT\ncounter-pulse, brake,\ncomplete onto centre, roll"];
+  SEARCH [label="SEARCH_LINE\ngrowing left/right sweep\n(never gives up)"];
+  GAP [label="GAP_BRIDGE\nstraight 230 ms"];
+  BACK [label="BACK_UP\nreverse to the line end\n(max 400 ms)"];
+  REV [label="REVERSE_OUT\nreverse out of a circle\n(<= 2 black + 150 ms)"];
+  FIN [label="FINISHED\nmotors off", fillcolor="#F1EFE8", color="#5F5E5A"];
+  FAULT [label="FAULT\nmotors off\n(defined, never entered in v2)", fillcolor="#FCEBEB", color="#A32D2D", style="rounded,dashed,filled"];
+  DEC [shape=diamond, label="decision\n(explorer or\nsolve plan)", fillcolor="#FAEEDA", color="#854F0B"];
+
+  WAIT -> LEAVE [label="armed (R or G)\n+ 2 s"];
+  LEAVE -> FOLLOW [label="< 5 black for 50 ms\n(or 4 s timeout)"];
+  FOLLOW -> ADV [label="FL&C or FR&C\nfor 3 ms (not in 400 ms\ncooldown after a turn)"];
+  FOLLOW -> GAP [label="all white 15 ms,\nline was centred"];
+  FOLLOW -> SEARCH [label="all white 15 ms,\nline was off-centre"];
+  ADV -> DEC [label="after 110 ms,\nexits seen"];
+  ADV -> SEARCH [label="no exit at all\n(false alarm)"];
+  ADV -> REV [label="all 5 black = circle\n(finish while exploring)"];
+  ADV -> FIN [label="all 5 black =\nstart (map done)\nor finish (solved)"];
+  DEC -> TURN [label="L / R / B (U-turn)"];
+  DEC -> FOLLOW [label="S (straight)"];
+  DEC -> FIN [label="X (explorer done)"];
+  TURN -> EXIT [label="centre on line after\n200 ms (U-turn 400 ms)"];
+  TURN -> SEARCH [label="5 s timeout"];
+  EXIT -> FOLLOW [label="roll 60 ms"];
+  SEARCH -> FOLLOW [label="any sensor black"];
+  GAP -> FOLLOW [label="line found again"];
+  GAP -> BACK [label="230 ms, still white\n= dead end"];
+  BACK -> TURN [label="line end reached:\nrecord dead end, U-turn"];
+  BACK -> FIN [label="explorer done (X)"];
+  REV -> TURN [label="out of the circle:\nU-turn"];
+  FIN -> WAIT [label="G (solve) from PC"];
+  {rank=same; GAP; SEARCH;}
+  {rank=same; TURN; DEC;}
+}

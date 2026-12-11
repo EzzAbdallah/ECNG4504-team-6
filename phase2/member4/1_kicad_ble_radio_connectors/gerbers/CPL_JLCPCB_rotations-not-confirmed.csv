@@ -1,0 +1,36 @@
+Designator,Mid X,Mid Y,Layer,Rotation,Note
+C401,102.600mm,-110.000mm,Top,90,"rotations not confirmed in JLC's viewer | KiCad 90 + 0 (2-pad passive, symmetric; confidence high)"
+C402,109.600mm,-110.000mm,Top,90,"rotations not confirmed in JLC's viewer | KiCad 90 + 0 (2-pad passive, symmetric; confidence high)"
+C403,146.560mm,-117.140mm,Top,0,"rotations not confirmed in JLC's viewer | KiCad 0 + 0 (2-pad passive, symmetric; confidence high)"
+C404,146.560mm,-118.090mm,Top,0,"rotations not confirmed in JLC's viewer | KiCad 0 + 0 (2-pad passive, symmetric; confidence high)"
+C405,147.450mm,-122.600mm,Top,270,"rotations not confirmed in JLC's viewer | KiCad -90 + 0 (2-pad passive, symmetric; confidence high)"
+C406,146.400mm,-115.730mm,Top,90,"rotations not confirmed in JLC's viewer | KiCad 90 + 0 (2-pad passive, symmetric; confidence high)"
+C407,144.900mm,-123.600mm,Top,270,"rotations not confirmed in JLC's viewer | KiCad -90 + 0 (2-pad passive, symmetric; confidence high)"
+C408,144.600mm,-112.400mm,Top,90,"rotations not confirmed in JLC's viewer | KiCad 90 + 0 (2-pad passive, symmetric; confidence high)"
+C409,138.520mm,-114.300mm,Top,180,"rotations not confirmed in JLC's viewer | KiCad 180 + 0 (2-pad passive, symmetric; confidence high)"
+C410,137.000mm,-121.250mm,Top,180,"rotations not confirmed in JLC's viewer | KiCad 180 + 0 (2-pad passive, symmetric; confidence high)"
+C411,137.200mm,-115.250mm,Top,180,"rotations not confirmed in JLC's viewer | KiCad 180 + 0 (2-pad passive, symmetric; confidence high)"
+C412,142.900mm,-128.000mm,Top,90,"rotations not confirmed in JLC's viewer | KiCad 90 + 0 (2-pad passive, symmetric; confidence high)"
+C413,148.400mm,-126.600mm,Top,90,"rotations not confirmed in JLC's viewer | KiCad 90 + 0 (2-pad passive, symmetric; confidence high)"
+C414,144.600mm,-109.300mm,Top,90,"rotations not confirmed in JLC's viewer | KiCad 90 + 0 (2-pad passive, symmetric; confidence high)"
+C415,138.600mm,-109.300mm,Top,90,"rotations not confirmed in JLC's viewer | KiCad 90 + 0 (2-pad passive, symmetric; confidence high)"
+C418,135.837mm,-123.788mm,Top,270,"rotations not confirmed in JLC's viewer | KiCad -90 + 0 (2-pad passive, symmetric; confidence high)"
+FL401,149.100mm,-119.000mm,Top,180,"rotations not confirmed in JLC's viewer | KiCad 180 + 0 (custom footprint, pin 1 lower-left (Johanson drawing); no EasyEDA reference; confidence low)"
+J402,110.700mm,-134.000mm,Top,0,"rotations not confirmed in JLC's viewer | KiCad 0 + 0 (no table entry; pin 1 at -x, check housing orientation; confidence low)"
+J403,128.200mm,-134.000mm,Top,0,"rotations not confirmed in JLC's viewer | KiCad 0 + 0 (no table entry; pin 1 at -x, check housing orientation; confidence low)"
+J404,141.800mm,-134.000mm,Top,0,"rotations not confirmed in JLC's viewer | KiCad 0 + 0 (no table entry; pin 1 at -x, check housing orientation; confidence low)"
+Q401,113.000mm,-120.000mm,Top,180,rotations not confirmed in JLC's viewer | KiCad 0 + 180 (community table ^SOT-23 = 180 (EasyEDA pin 1 opposite to KiCad); confidence medium)
+Q402,120.000mm,-120.000mm,Top,180,rotations not confirmed in JLC's viewer | KiCad 0 + 180 (community table ^SOT-23 = 180 (EasyEDA pin 1 opposite to KiCad); confidence medium)
+Q403,127.000mm,-120.000mm,Top,180,rotations not confirmed in JLC's viewer | KiCad 0 + 180 (community table ^SOT-23 = 180 (EasyEDA pin 1 opposite to KiCad); confidence medium)
+R401,113.000mm,-115.600mm,Top,90,"rotations not confirmed in JLC's viewer | KiCad 90 + 0 (2-pad passive, symmetric; confidence high)"
+R402,113.000mm,-124.400mm,Top,90,"rotations not confirmed in JLC's viewer | KiCad 90 + 0 (2-pad passive, symmetric; confidence high)"
+R403,120.000mm,-115.600mm,Top,90,"rotations not confirmed in JLC's viewer | KiCad 90 + 0 (2-pad passive, symmetric; confidence high)"
+R404,120.000mm,-124.400mm,Top,90,"rotations not confirmed in JLC's viewer | KiCad 90 + 0 (2-pad passive, symmetric; confidence high)"
+R405,127.000mm,-115.600mm,Top,90,"rotations not confirmed in JLC's viewer | KiCad 90 + 0 (2-pad passive, symmetric; confidence high)"
+R406,127.000mm,-124.400mm,Top,90,"rotations not confirmed in JLC's viewer | KiCad 90 + 0 (2-pad passive, symmetric; confidence high)"
+R407,145.450mm,-114.400mm,Top,90,"rotations not confirmed in JLC's viewer | KiCad 90 + 0 (2-pad passive, symmetric; confidence high)"
+R408,151.000mm,-111.600mm,Top,90,"rotations not confirmed in JLC's viewer | KiCad 90 + 0 (2-pad passive, symmetric; confidence high)"
+U401,106.000mm,-110.000mm,Top,180,rotations not confirmed in JLC's viewer | KiCad 0 + 180 (community table ^SOT-23 = 180 (EasyEDA pin 1 opposite to KiCad); confidence medium)
+U402,142.000mm,-119.000mm,Top,270,rotations not confirmed in JLC's viewer | KiCad 0 + 270 (community table ^QFN- = 270 (EasyEDA QFN pin 1 rotated vs KiCad upper-left); confidence medium)
+Y401,145.650mm,-126.900mm,Top,0,rotations not confirmed in JLC's viewer | KiCad 0 + 0 (no table entry; KiCad pin 1 lower-left as in YXC drawing; confidence low)
+Y402,141.600mm,-109.300mm,Top,0,"rotations not confirmed in JLC's viewer | KiCad 0 + 0 (2-pad, non-polar; confidence high)"

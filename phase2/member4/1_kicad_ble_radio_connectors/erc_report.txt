@@ -1,0 +1,86 @@
+ERC report (2026-12-10T22:30:11, Encoding UTF8)
+Report includes: Errors, Warnings, Exclusions
+
+***** Sheet /
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(40.64 mm, 121.92 mm): Global Label 'S_FL'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(40.64 mm, 124.46 mm): Global Label 'S_L'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(40.64 mm, 127.00 mm): Global Label 'S_C'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(40.64 mm, 129.54 mm): Global Label 'S_R'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(40.64 mm, 132.08 mm): Global Label 'S_FR'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(40.64 mm, 162.56 mm): Global Label 'ENC_L_A'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(40.64 mm, 165.10 mm): Global Label 'ENC_L_B'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(91.44 mm, 162.56 mm): Global Label 'ENC_R_A'
+[isolated_pin_label]: Label connected to only one pin
+    ; warning
+    @(91.44 mm, 165.10 mm): Global Label 'ENC_R_B'
+[single_global_label]: Global label only appears once in the schematic
+    ; warning (excluded)
+    @(40.64 mm, 121.92 mm): Global Label 'S_FL'
+    contract net, connects at merge
+[single_global_label]: Global label only appears once in the schematic
+    ; warning (excluded)
+    @(40.64 mm, 124.46 mm): Global Label 'S_L'
+    contract net, connects at merge
+[single_global_label]: Global label only appears once in the schematic
+    ; warning (excluded)
+    @(40.64 mm, 127.00 mm): Global Label 'S_C'
+    contract net, connects at merge
+[single_global_label]: Global label only appears once in the schematic
+    ; warning (excluded)
+    @(40.64 mm, 129.54 mm): Global Label 'S_R'
+    contract net, connects at merge
+[single_global_label]: Global label only appears once in the schematic
+    ; warning (excluded)
+    @(40.64 mm, 132.08 mm): Global Label 'S_FR'
+    contract net, connects at merge
+[single_global_label]: Global label only appears once in the schematic
+    ; warning (excluded)
+    @(40.64 mm, 162.56 mm): Global Label 'ENC_L_A'
+    contract net, connects at merge
+[single_global_label]: Global label only appears once in the schematic
+    ; warning (excluded)
+    @(40.64 mm, 165.10 mm): Global Label 'ENC_L_B'
+    contract net, connects at merge
+[single_global_label]: Global label only appears once in the schematic
+    ; warning (excluded)
+    @(91.44 mm, 162.56 mm): Global Label 'ENC_R_A'
+    contract net, connects at merge
+[single_global_label]: Global label only appears once in the schematic
+    ; warning (excluded)
+    @(91.44 mm, 165.10 mm): Global Label 'ENC_R_B'
+    contract net, connects at merge
+[single_global_label]: Global label only appears once in the schematic
+    ; warning (excluded)
+    @(129.54 mm, 53.34 mm): Global Label 'BLE_RX5'
+    contract net, connects at merge
+[single_global_label]: Global label only appears once in the schematic
+    ; warning (excluded)
+    @(179.07 mm, 53.34 mm): Global Label 'BLE_TX5'
+    contract net, connects at merge
+[single_global_label]: Global label only appears once in the schematic
+    ; warning (excluded)
+    @(228.60 mm, 53.34 mm): Global Label 'BLE_STATE'
+    contract net, connects at merge
+
+ ** ERC messages: 21  Errors 0  Warnings 21
+
+ ** Ignored checks:
+    - Four connection points are joined together
+    - SPICE model issue
+    - Assigned footprint doesn't match footprint filters

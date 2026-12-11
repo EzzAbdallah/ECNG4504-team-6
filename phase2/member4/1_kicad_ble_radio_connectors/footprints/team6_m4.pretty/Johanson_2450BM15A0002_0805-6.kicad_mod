@@ -1,0 +1,147 @@
+(footprint "Johanson_2450BM15A0002_0805-6"
+	(version 20260206)
+	(generator "pcbnew")
+	(generator_version "10.0")
+	(layer "F.Cu")
+	(descr "Johanson 2450BM15A0002 2.45 GHz balun-filter for TI CC254x, EIA 0805, 6 terminals, 0.65 mm pitch. Land per datasheet p.4 'PCB Layout': pads 0.35 x 1.0 mm, 0.8 mm between rows. 1 = 50 ohm unbalanced, 3/4 = balanced, 2/5/6 = GND")
+	(tags "balun 2450BM15A0002 CC2541")
+	(property "Reference" "REF**"
+		(at 0 -1.9 0)
+		(layer "F.Fab")
+		(uuid "fd41baab-832e-415b-883b-d808ccd78bd2")
+		(effects
+			(font
+				(size 0.8 0.8)
+				(thickness 0.12)
+			)
+		)
+	)
+	(property "Value" "Johanson_2450BM15A0002_0805-6"
+		(at 0 1.9 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "7ab1a5c5-1546-4308-8e49-29cb8ff6ae35")
+		(effects
+			(font
+				(size 0.6 0.6)
+				(thickness 0.1)
+			)
+		)
+	)
+	(property "Datasheet" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "15d8a63d-58d1-4bcf-b82d-181b8366e0d9")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(property "Description" ""
+		(at 0 0 0)
+		(layer "F.Fab")
+		(hide yes)
+		(uuid "32ffb2df-e309-4c06-a8e5-7c465c9dd84f")
+		(effects
+			(font
+				(size 1.27 1.27)
+			)
+		)
+	)
+	(attr smd)
+	(duplicate_pad_numbers_are_jumpers no)
+	(fp_circle
+		(center -1.15 1.4)
+		(end -1.05 1.4)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill yes)
+		(layer "F.SilkS")
+		(uuid "2f91a588-49fe-4a4a-ad8b-17f8fb1c4bdf")
+	)
+	(fp_rect
+		(start -1.25 -1.55)
+		(end 1.25 1.55)
+		(stroke
+			(width 0.05)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.CrtYd")
+		(uuid "195bcb52-52e7-4eda-8d02-0fe7a28b5f24")
+	)
+	(fp_rect
+		(start -1 -0.625)
+		(end 1 0.625)
+		(stroke
+			(width 0.1)
+			(type solid)
+		)
+		(fill no)
+		(layer "F.Fab")
+		(uuid "6b400edb-91fc-472e-872e-3fdd6c288a4c")
+	)
+	(fp_circle
+		(center -0.7 0.4)
+		(end -0.549999 0.4)
+		(stroke
+			(width 0.1)
+			(type default)
+		)
+		(fill yes)
+		(layer "F.Fab")
+		(uuid "4ace9539-7949-435b-a7db-e206a5357fef")
+	)
+	(pad "1" smd rect
+		(at -0.65 0.9)
+		(size 0.35 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "313b87cc-009d-4d18-b933-8b8bf19dede9")
+	)
+	(pad "2" smd rect
+		(at 0 0.9)
+		(size 0.35 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "704a01f1-5497-4575-b0e8-04739998fd67")
+	)
+	(pad "3" smd rect
+		(at 0.65 0.9)
+		(size 0.35 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "649394fe-3c4e-488b-bb81-83054a5a0af2")
+	)
+	(pad "4" smd rect
+		(at 0.65 -0.9)
+		(size 0.35 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "eeec7166-dfdd-47df-a048-664275f5971a")
+	)
+	(pad "5" smd rect
+		(at 0 -0.9)
+		(size 0.35 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "61c96bca-fb25-4a20-812e-45d2294be01c")
+	)
+	(pad "6" smd rect
+		(at -0.65 -0.9)
+		(size 0.35 1)
+		(layers "F.Cu" "F.Mask" "F.Paste")
+		(uuid "23d9d41e-a915-4891-916c-b52f0c46e6d0")
+	)
+	(embedded_fonts no)
+	(model "${KICAD10_3DMODEL_DIR}/Inductor_SMD.3dshapes/L_0805_2012Metric.step"
+		(offset
+			(xyz 0 0 0)
+		)
+		(scale
+			(xyz 1 1 1)
+		)
+		(rotate
+			(xyz 0 0 0)
+		)
+	)
+)

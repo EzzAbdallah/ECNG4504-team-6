@@ -1,0 +1,16 @@
+FIT CHECKS (mm)
+ board vs tyres: |y|max 40 vs inner tyre face 43 -> clearance 3.0
+ board end x 148 vs battery x 151 -> gap 3.0 | board front x 5 vs plate front x 0 -> 5.0
+ blocks: M4 x 7..45, M1 x 49..94, M2 x 98..148 -> gaps 4 4 | M2 end vs board end 0.0
+ AE401 copper front-right point (car x, y): (7.35, 38.25) | distance to corner-arc centre 1.41 -> copper to rounded edge 1.59 (rule 0.5)
+ M4 block corner (7, 40) to arc centre 3.16 -> block corner trimmed by 0.16 (edge only, no copper)
+ J402 courtyard car x 36.2..44.8, y -16.0..5.4 -> gap to M1 (x 49): 4.2
+ J403 courtyard car x 36.2..44.8, y 5.5..18.9 -> gap to M1 (x 49): 4.2
+ J404 courtyard car x 36.2..44.8, y 19.1..32.5 -> gap to M1 (x 49): 4.2
+ H401 (M4 M2 hole) at car (10.0, -13.0)
+ H402 (M4 M2 hole) at car (42.0, 37.0)
+ hole (9, -28): centre to nearest board edge 4, to blocks {'M4': 12.0, 'M1': 40.0, 'M2': 89.1}
+ hole (144, -36): centre to nearest board edge 4, to blocks {'M4': 101.0, 'M1': 50.7, 'M2': 11.0}
+ hole (144, 36): centre to nearest board edge 4, to blocks {'M4': 99.0, 'M1': 50.7, 'M2': 11.0}
+ hole (50, -36): centre to nearest board edge 4, to blocks {'M4': 20.6, 'M1': 8.5, 'M2': 49.2}
+ J402 to sensor bar (x 15): cable run ~ 21.2 mm forward

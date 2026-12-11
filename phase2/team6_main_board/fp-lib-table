@@ -1,0 +1,13 @@
+(fp_lib_table
+  (lib (name "Capacitor_SMD")(type "KiCad")(uri "${KIPRJMOD}/footprints/Capacitor_SMD.pretty")(options "")(descr ""))
+  (lib (name "Connector_JST")(type "KiCad")(uri "${KIPRJMOD}/footprints/Connector_JST.pretty")(options "")(descr ""))
+  (lib (name "Connector_PinHeader_2.54mm")(type "KiCad")(uri "${KIPRJMOD}/footprints/Connector_PinHeader_2.54mm.pretty")(options "")(descr ""))
+  (lib (name "Crystal")(type "KiCad")(uri "${KIPRJMOD}/footprints/Crystal.pretty")(options "")(descr ""))
+  (lib (name "Package_TO_SOT_SMD")(type "KiCad")(uri "${KIPRJMOD}/footprints/Package_TO_SOT_SMD.pretty")(options "")(descr ""))
+  (lib (name "Resistor_SMD")(type "KiCad")(uri "${KIPRJMOD}/footprints/Resistor_SMD.pretty")(options "")(descr ""))
+  (lib (name "team6_m4")(type "KiCad")(uri "${KIPRJMOD}/footprints/team6_m4.pretty")(options "")(descr ""))
+  (lib (name "MountingHole")(type "KiCad")(uri "${KIPRJMOD}/footprints/MountingHole.pretty")(options "")(descr ""))
+  (lib (name "TestPoint")(type "KiCad")(uri "${KIPRJMOD}/footprints/TestPoint.pretty")(options "")(descr ""))
+  (lib (name "Connector_AMASS")(type "KiCad")(uri "${KIPRJMOD}/footprints/Connector_AMASS.pretty")(options "")(descr "stock copy: J101 XT30UPB-M"))
+  (lib (name "Koppar")(type "KiCad")(uri "${KIPRJMOD}/footprints/Koppar.pretty")(options "")(descr "fiducial (from M2)"))
+)

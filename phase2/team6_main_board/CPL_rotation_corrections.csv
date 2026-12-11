@@ -1,0 +1,97 @@
+Ref,Footprint,LCSC,KiCad rot,JLC rot,BEFORE preview,"Centre shift X,Y (mm, CPL axes)",Reason
+C202,C_0603_1608Metric,C14663,0,0,n/a,,no database rule; 2-pad non-polar
+C203,C_0603_1608Metric,C14663,180,180,n/a,,no database rule; 2-pad non-polar
+C204,C_0603_1608Metric,C14663,270,270,n/a,,no database rule; 2-pad non-polar
+C205,C_0603_1608Metric,C14663,270,270,n/a,,no database rule; 2-pad non-polar
+C206,C_0603_1608Metric,C14663,90,90,n/a,,no database rule; 2-pad non-polar
+C101,CP_Elec_10x10,C176672,0,180,wrong,,database ^CP_Elec_10x10 +180 (applied): electrolytic polarity reversed in BEFORE
+C102,C_0603_1608Metric,C14663,90,90,n/a,,no database rule; 2-pad non-polar
+C103,C_0805_2012Metric,C15850,0,0,n/a,,no database rule; 2-pad non-polar
+C104,C_0603_1608Metric,C14663,270,270,n/a,,no database rule; 2-pad non-polar
+C105,C_0603_1608Metric,C14663,0,0,n/a,,no database rule; 2-pad non-polar
+C106,C_0805_2012Metric,C45783,180,180,n/a,,no database rule; 2-pad non-polar
+C107,C_0805_2012Metric,C45783,180,180,n/a,,no database rule; 2-pad non-polar
+C108,C_0805_2012Metric,C15850,90,90,n/a,,no database rule; 2-pad non-polar
+C109,C_0603_1608Metric,C14663,0,0,n/a,,no database rule; 2-pad non-polar
+C110,C_0603_1608Metric,C14663,90,90,n/a,,no database rule; 2-pad non-polar
+C111,C_0805_2012Metric,C15850,180,180,n/a,,no database rule; 2-pad non-polar
+C112,C_0603_1608Metric,C14663,90,90,n/a,,no database rule; 2-pad non-polar
+C113,C_0603_1608Metric,C14663,270,270,n/a,,no database rule; 2-pad non-polar
+C114,C_0603_1608Metric,C14663,180,180,n/a,,no database rule; 2-pad non-polar
+C201,C_0805_2012Metric,C15850,180,180,n/a,,no database rule; 2-pad non-polar
+C207,C_0603_1608Metric,C14663,90,90,n/a,,no database rule; 2-pad non-polar
+C208,C_0603_1608Metric,C14663,90,90,n/a,,no database rule; 2-pad non-polar
+C209,C_0603_1608Metric,C14663,90,90,n/a,,no database rule; 2-pad non-polar
+C210,C_0603_1608Metric,C14663,180,180,n/a,,no database rule; 2-pad non-polar
+C211,C_0603_1608Metric,C1653,270,270,n/a,,no database rule; 2-pad non-polar
+C212,C_0603_1608Metric,C1653,0,0,n/a,,no database rule; 2-pad non-polar
+C401,C_0603_1608Metric,C15849,90,90,n/a,,no database rule; 2-pad non-polar
+C402,C_0603_1608Metric,C15849,90,90,n/a,,no database rule; 2-pad non-polar
+C403,C_0402_1005Metric,C1525,0,0,n/a,,no database rule; 2-pad non-polar
+C404,C_0402_1005Metric,C1525,0,0,n/a,,no database rule; 2-pad non-polar
+C405,C_0402_1005Metric,C1525,270,270,n/a,,no database rule; 2-pad non-polar
+C406,C_0402_1005Metric,C1525,90,90,n/a,,no database rule; 2-pad non-polar
+C407,C_0402_1005Metric,C1525,270,270,n/a,,no database rule; 2-pad non-polar
+C408,C_0402_1005Metric,C1525,90,90,n/a,,no database rule; 2-pad non-polar
+C409,C_0402_1005Metric,C1525,180,180,n/a,,no database rule; 2-pad non-polar
+C410,C_0402_1005Metric,C1525,180,180,n/a,,no database rule; 2-pad non-polar
+C411,C_0402_1005Metric,C52923,180,180,n/a,,no database rule; 2-pad non-polar
+C412,C_0402_1005Metric,C1547,90,90,n/a,,no database rule; 2-pad non-polar
+C413,C_0402_1005Metric,C1547,90,90,n/a,,no database rule; 2-pad non-polar
+C414,C_0402_1005Metric,C1549,90,90,n/a,,no database rule; 2-pad non-polar
+C415,C_0402_1005Metric,C1549,90,90,n/a,,no database rule; 2-pad non-polar
+C418,C_0603_1608Metric,C19702,270,270,n/a,,no database rule; 2-pad non-polar
+D101,D_SOD-123,C173429,0,0,correct,,per-part +0: cathode band on the silk cathode mark
+D201,D_SOD-123,C81598,180,180,not visible,,per-part +0: band hidden under the ref text
+D202,LED_0603_1608Metric,C2286,90,90,not visible,,"per-part +0: 0603 LED, polarity mark too small"
+D203,LED_0603_1608Metric,C12624,90,90,not visible,,"per-part +0: 0603 LED, polarity mark too small"
+D204,D_SOD-123,C64885,0,0,correct,,per-part +0: cathode band on the silk cathode mark
+F101,Fuse_Littelfuse-NANO2-451_453,C66503,270,270,n/a,,no database rule; 2-pad non-polar
+FL401,Johanson_2450BM15A0002_0805-6,C114062,180,180,not visible,,"per-part +0: 0805 6-pad balun, too small (excluded as shortfall)"
+J101,AMASS_XT30UPB-M_1x02_P5.0mm_Vertical,C428721,270,270,not visible,"+0.000,-2.500","per-part +0: model was 2.5 mm off (origin = pin 1); centre fixed, check rotation in AFTER"
+J102,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,C20079,0,0,not visible,"+1.250,-0.000",per-part +0: XH box has no visible pin-1 mark; centre fixed
+J103,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,C20079,0,0,not visible,"+1.250,-0.000",per-part +0: XH box has no visible pin-1 mark; centre fixed
+J104,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,C20079,180,180,not visible,"-1.250,-0.000",per-part +0: XH box has no visible pin-1 mark; centre fixed
+J105,JST_XH_B2B-XH-A_1x02_P2.50mm_Vertical,C20079,180,180,not visible,"-1.250,-0.000",per-part +0: XH box has no visible pin-1 mark; centre fixed
+J201,USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal,C3025063,90,90,correct,"-1.140,-0.000",per-part +0: opening at the board edge; centre moved to the pad-box centre
+J202,PinHeader_2x03_P2.54mm_Vertical,C55213914,0,0,not visible,"+1.270,-2.540","per-part +0: 2x3 header, no pin-1 mark on the model; centre fixed"
+J402,JST_PH_B8B-PH-SM4-TB_1x08-1MP_P2.00mm_Vertical,C495548,0,0,correct,,per-part +0: B8B model (C495548) legs on the signal pads
+J403,JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical,C160354,0,180,wrong,,"per-part +180: B4B-PH-SM4-TB model (C160354) drawn legs over the MP pads, body over the signal pads (opposite of J402's B8B); pad-box centre = footprint origin, so this is rotation, not offset. Database has no JST_PH_B rule"
+J404,JST_PH_B4B-PH-SM4-TB_1x04-1MP_P2.00mm_Vertical,C160354,0,180,wrong,,"per-part +180: B4B-PH-SM4-TB model (C160354) drawn legs over the MP pads, body over the signal pads (opposite of J402's B8B); pad-box centre = footprint origin, so this is rotation, not offset. Database has no JST_PH_B rule"
+L101,L_Bourns_SRN6045TA,C2044594,0,0,n/a,,no database rule; 2-pad non-polar
+Q101,SOIC-8_3.9x4.9mm_P1.27mm,C16072,270,180,wrong,,database ^SOIC- +270 (applied): JLC pin-1 dot 90 deg from the silk pin-1 mark
+Q401,SOT-23,C78284,0,0,correct,,"database ^SOT-23 -90 NOT applied, per-part +0: leads on the pads, body dot on pad 1; database ^SOT-23 -90 not applied (it would be wrong for these models)"
+Q402,SOT-23,C78284,0,0,correct,,"database ^SOT-23 -90 NOT applied, per-part +0: leads on the pads, body dot on pad 1; database ^SOT-23 -90 not applied (it would be wrong for these models)"
+Q403,SOT-23,C78284,0,0,correct,,"database ^SOT-23 -90 NOT applied, per-part +0: leads on the pads, body dot on pad 1; database ^SOT-23 -90 not applied (it would be wrong for these models)"
+R101,R_0603_1608Metric,C25803,0,0,n/a,,no database rule; 2-pad non-polar
+R102,R_0603_1608Metric,C25804,180,180,n/a,,no database rule; 2-pad non-polar
+R103,R_0603_1608Metric,C25804,0,0,n/a,,no database rule; 2-pad non-polar
+R104,R_0603_1608Metric,C25803,90,90,n/a,,no database rule; 2-pad non-polar
+R105,R_0603_1608Metric,C4216,90,90,n/a,,no database rule; 2-pad non-polar
+R201,R_0603_1608Metric,C23186,0,0,n/a,,no database rule; 2-pad non-polar
+R202,R_0603_1608Metric,C23186,90,90,n/a,,no database rule; 2-pad non-polar
+R203,R_0603_1608Metric,C25804,180,180,n/a,,no database rule; 2-pad non-polar
+R204,R_0603_1608Metric,C21190,270,270,n/a,,no database rule; 2-pad non-polar
+R205,R_0603_1608Metric,C21190,180,180,n/a,,no database rule; 2-pad non-polar
+R206,R_0603_1608Metric,C21190,0,0,n/a,,no database rule; 2-pad non-polar
+R207,R_0603_1608Metric,C21190,180,180,n/a,,no database rule; 2-pad non-polar
+R401,R_0603_1608Metric,C25804,90,90,n/a,,no database rule; 2-pad non-polar
+R402,R_0603_1608Metric,C25804,90,90,n/a,,no database rule; 2-pad non-polar
+R403,R_0603_1608Metric,C25804,90,90,n/a,,no database rule; 2-pad non-polar
+R404,R_0603_1608Metric,C25804,90,90,n/a,,no database rule; 2-pad non-polar
+R405,R_0603_1608Metric,C25804,90,90,n/a,,no database rule; 2-pad non-polar
+R406,R_0603_1608Metric,C25804,90,90,n/a,,no database rule; 2-pad non-polar
+R407,R_0402_1005Metric,C25796,90,90,n/a,,no database rule; 2-pad non-polar
+R408,R_0402_1005Metric,C17168,90,90,n/a,,no database rule; 2-pad non-polar
+SW201,SW_SPST_B3S-1000,C2733655,90,90,correct,,"database ^SW_SPST_B3 +90 NOT applied, per-part +0: leads on the pads; database ^SW_SPST_B3 +90 not applied"
+U101,TSOT-23-6,C2071056,0,0,correct,,"database ^TSOT-23 +180 NOT applied, per-part +0: body dot on pad 1; database ^TSOT-23 +180 not applied"
+U102,SSOP-24_5.3x8.2mm_P0.65mm,C141517,90,0,wrong,,database ^SSOP- +270 (applied): JLC pin-1 dot 90 deg from the silk pin-1 mark
+U103,SSOP-24_5.3x8.2mm_P0.65mm,C141517,270,180,wrong,,database ^SSOP- +270 (applied): JLC pin-1 dot 90 deg from the silk pin-1 mark
+U201,TQFP-100_14x14mm_P0.5mm,C22460,0,270,wrong,,database ^TQFP- +270 (applied): JLC pin-1 dot 90 deg from the silk pin-1 mark
+U202,SOIC-16_3.9x9.9mm_P1.27mm,C84681,270,180,wrong,,database ^SOIC- +270 (applied): JLC pin-1 dot 90 deg from the silk pin-1 mark
+U203,SOT-23-6,C5261088,180,180,correct,,"database ^SOT-23 -90 NOT applied, per-part +0: leads on the pads, body dot on pad 1; database ^SOT-23 -90 not applied (it would be wrong for these models)"
+U401,SOT-23-5,C82942,0,0,correct,,"database ^SOT-23 -90 NOT applied, per-part +0: leads on the pads, body dot on pad 1; database ^SOT-23 -90 not applied (it would be wrong for these models)"
+U402,TI_RHA0040H_VQFN-40-1EP_6x6mm_P0.5mm_EP4.5x4.5mm_ThermalVias,C22206,0,0,correct,,per-part +0: JLC pin-1 dot on the silk pin-1 dot (no database rule matches TI_RHA0040H_VQFN-40; pinned to 0)
+Y201,Crystal_SMD_3225-4Pin_3.2x2.5mm,C13738,270,270,correct,,per-part +0: JLC pin-1 dot on the silk pin-1 corner
+Y401,Crystal_SMD_3225-4Pin_3.2x2.5mm,C113671,0,0,correct,,per-part +0: JLC pin-1 dot on the silk pin-1 corner
+Y402,Crystal_SMD_3215-2Pin_3.2x1.5mm,C32346,0,0,n/a,,"per-part +0: 2-pin crystal, non-polar"

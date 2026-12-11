@@ -1,0 +1,23 @@
+Reference,Quantity,Value,Footprint,Seller,Seller PN,MPN,Manufacturer,Match,Stock,Unit Price,Line Total,Currency,URL
+"C1",1,"CL21A106KAYNNNE","Capacitor_SMD:C_0805_2012Metric","jlcpcb","C15850","CL21A106KAYNNNE","Samsung Electro-Mechanics","exact","8467220","0.0221","0.0221","USD","https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_samsung-electro-mechanics-cl21a106kaynnne_C15850.html"
+"C2, C3, C4, C5, C6, C7, C8, C9, C10",9,"CC0603KRX7R9BB104","Capacitor_SMD:C_0603_1608Metric","jlcpcb","C14663","CC0603KRX7R9BB104","YAGEO","exact","33973500","0.0051","0.0459","USD","https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_yageo-cc0603krx7r9bb104_C14663.html"
+"C11, C12",2,"CL10C220JB8NNNC","Capacitor_SMD:C_0603_1608Metric","jlcpcb","C1653","CL10C220JB8NNNC","Samsung Electro-Mechanics","exact","2471508","0.0089","0.0178","USD","https://www.lcsc.com/product-detail/multilayer-ceramic-capacitors-mlcc-smd-smt_samsung-electro-mechanics-cl10c220jb8nnnc_C1653.html"
+"D1",1,"1N4148W","Diode_SMD:D_SOD-123","jlcpcb","C81598","1N4148W","ST(Semtech)","exact","3284201","0.0123","0.0123","USD","https://www.lcsc.com/product-detail/switching-diodes_st-semtech-1n4148w_C81598.html"
+"D2",1,"KT-0603R","LED_SMD:LED_0603_1608Metric","jlcpcb","C2286","KT-0603R","Hubei KENTO Elec","exact","9929417","0.0077","0.0077","USD","https://www.lcsc.com/product-detail/led-indication-discrete_hubei-kento-elec-kt-0603r_C2286.html"
+"D3",1,"KT-0603G","LED_SMD:LED_0603_1608Metric","jlcpcb","C12624","KT-0603G","Hubei KENTO Elec","exact","473413","0.0119","0.0119","USD","https://www.lcsc.com/product-detail/led-indication-discrete_hubei-kento-elec-kt-0603g_C12624.html"
+"D4",1,"B5819W","Diode_SMD:D_SOD-123","jlcpcb","C64885","B5819W","MDD(Microdiode Semiconductor)","exact","379263","0.0195","0.0195","USD","https://www.lcsc.com/product-detail/schottky-diodes_mdd-microdiode-semiconductor-b5819w_C64885.html"
+"J1",1,"USB4105-GF-A-060","Connector_USB:USB_C_Receptacle_GCT_USB4105-xx-A_16P_TopMnt_Horizontal","mouser","640-USB4105-GF-A-060","USB4105-GF-A-060","GCT","exact","26885","0.8","0.8","USD","https://eu.mouser.com/en/ProductDetail/GCT/USB4105-GF-A-060?qs=QNEnbhJQKvY2mocwNJzgfA%3D%3D"
+"J2",1,"PZ2.54-2x3PLT-L11.0","Connector_PinHeader_2.54mm:PinHeader_2x03_P2.54mm_Vertical","jlcpcb","C55213914","PZ2.54-2x3PLT-L11.0","SHOU HAN","exact","437","0.0306","0.0306","USD","https://www.lcsc.com/search?q=C55213914"
+"J3, J4",2,"YXY-PZ2.54-1X8PIN-DIP","Connector_PinHeader_2.54mm:PinHeader_1x08_P2.54mm_Vertical","jlcpcb","C56434735","YXY-PZ2.54-1X8PIN-DIP","YIXINYING","exact","915","0.0369","0.0738","USD","https://www.lcsc.com/search?q=C56434735"
+"J5",1,"YXY-PZ2.54-1X5PIN-DIP","Connector_PinHeader_2.54mm:PinHeader_1x05_P2.54mm_Vertical","jlcpcb","C56434582","YXY-PZ2.54-1X5PIN-DIP","YIXINYING","exact","9780","0.0231","0.0231","USD","https://www.lcsc.com/search?q=C56434582"
+"J6",1,"YXY-PZ2.54-1X6PIN-DIP","Connector_PinHeader_2.54mm:PinHeader_1x06_P2.54mm_Vertical","jlcpcb","C56434583","YXY-PZ2.54-1X6PIN-DIP","YIXINYING","exact","9850","0.0277","0.0277","USD","https://www.lcsc.com/search?q=C56434583"
+"R1, R2",2,"0603WAF5101T5E","Resistor_SMD:R_0603_1608Metric","","","","","no match found","","","","",""
+"R3",1,"0603WAF1002T5E","Resistor_SMD:R_0603_1608Metric","","","","","no match found","","","","",""
+"R4, R5, R6, R7",4,"0603WAF1001T5E","Resistor_SMD:R_0603_1608Metric","","","","","no match found","","","","",""
+"SW1",1,"B3S-1000P","Button_Switch_SMD:SW_SPST_B3S-1000","jlcpcb","C2733655","B3S-1000P","Omron Electronics","exact","243","0.3629","0.3629","USD","https://www.lcsc.com/product-detail/tactile-switches_omron-electronics-b3s-1000_C2733655.html"
+"U1",1,"ATMEGA2560-16AU","Package_QFP:TQFP-100_14x14mm_P0.5mm","jlcpcb","C22460","ATMEGA2560-16AU","Microchip Tech","exact","1411","13.2283","13.2283","USD","https://www.lcsc.com/product-detail/microcontrollers-mcu-mpu-soc_microchip-tech-atmega2560-16au_C22460.html"
+"U2",1,"CH340C","Package_SO:SOIC-16_3.9x9.9mm_P1.27mm","jlcpcb","C84681","CH340C","WCH(Jiangsu Qin Heng)","exact","53933","0.5448","0.5448","USD","https://www.lcsc.com/product-detail/usb-converters_wch-jiangsu-qin-heng-ch340c_C84681.html"
+"U3",1,"USBLC6-2SC6","Package_TO_SOT_SMD:SOT-23-6","jlcpcb","C5261088","USBLC6-2SC6","HXY MOSFET","exact","65049","0.0408","0.0408","USD","https://www.lcsc.com/product-detail/esd-and-surge-protection-tvs-esd_hxy-mosfet-usblc6-2sc6_C5261088.html"
+"Y1",1,"X322516MLB4SI","Crystal:Crystal_SMD_3225-4Pin_3.2x2.5mm","jlcpcb","C13738","X322516MLB4SI","YXC Crystal Oscillators","exact","419247","0.0912","0.0912","USD","https://www.lcsc.com/product-detail/crystals_yxc-crystal-oscillators-x322516mlb4si_C13738.html"
+
+"TOTAL",,,,,,,,,,,"15.36","USD",

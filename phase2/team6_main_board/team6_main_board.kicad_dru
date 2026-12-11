@@ -1,0 +1,116 @@
+(version 1)
+# Team 6 main board - design rules (written by tools/merge_pcb.py; do not edit by hand).
+# Board minimums (project setup): track 0.2, clearance 0.2, via 0.3/0.6, copper-edge 0.3. Below: JLC floors (from M4),
+# M1's net-class width floors, M4's RF rule, M2's own-footprint rules, and the ONE documented exception (M2_FINE).
+
+# JLCPCB standard 2-layer, 1.6 mm FR-4, 1 oz - manufacturing floor.
+# Source: jlcpcb.com/capabilities/pcb-capabilities (read 2026-12-10). Where Team 6 set a stricter
+# value (contract: track/space >= 0.2, vias 0.3/0.6) the board setup carries it; these rules only
+# guarantee that nothing on the board is below what JLC can make.
+# Project (board setup) rules are stricter: track 0.25, clearance 0.2, copper-edge 0.5.
+
+# --- copper ---
+(rule "JLC min track width"            # page: 1-2 layer 0.10/0.10 mm; we keep 0.127 (5 mil) as floor
+    (condition "A.Type == 'track'")
+    (constraint track_width (min 0.127mm)))
+(rule "JLC min clearance"
+    (constraint clearance (min 0.127mm)))
+(rule "JLC copper to board edge"       # page: routed edge >= 0.2 mm; Team 6 floor 0.3
+    (constraint edge_clearance (min 0.3mm)))
+
+# --- vias ---
+(rule "JLC via size"                   # page: min 0.15/0.25, preferred hole 0.2; < 0.45 dia costs more; Team 6 uses 0.3/0.6
+    (condition "A.Type == 'via'")
+    (constraint hole_size (min 0.3mm))
+    (constraint via_diameter (min 0.6mm)))
+(rule "JLC via annular ring"           # page: via diameter 0.1 (0.15 preferred) larger than hole
+    (condition "A.Type == 'via'")
+    (constraint annular_width (min 0.075mm)))
+(rule "JLC via hole-to-hole"           # page: Via Hole-to-Hole Spacing 0.2 mm
+    (condition "A.Type == 'via' && B.Type == 'via'")
+    (constraint hole_to_hole (min 0.2mm)))
+
+# --- plated / non-plated holes ---
+(rule "JLC PTH annular ring"           # page: 2-layer 1 oz absolute minimum 0.18, recommended 0.25
+    (condition "A.Type == 'pad' && A.Pad_Type == 'Through-hole'")
+    (constraint annular_width (min 0.18mm)))
+(rule "JLC pad hole-to-hole"           # page: Pad Hole-to-Hole Spacing 0.45 mm
+    (condition "A.Type == 'pad' && B.Type == 'pad'")
+    (constraint hole_to_hole (min 0.45mm)))
+(rule "JLC NPTH min"                   # page: Min. Non-plated holes 0.50 mm
+    (condition "A.Type == 'pad' && A.Pad_Type == 'NPTH, mechanical'")
+    (constraint hole_size (min 0.5mm)))
+(rule "JLC hole to copper"
+    (constraint hole_clearance (min 0.2mm)))
+
+# --- silkscreen ---
+(rule "JLC silk to pad"                # page: Pad To Silkscreen 0.15 mm
+    (layer "?.Silkscreen")
+    (condition "B.Type == 'pad'")
+    (constraint silk_clearance (min 0.15mm)))
+(rule "JLC silk text"                  # page: min text height 1.0 mm, line width >= 0.15 mm
+    (layer "?.Silkscreen")
+    (condition "A.Type == 'text' || A.Type == 'field'")
+    (constraint text_height (min 1.0mm))
+    (constraint text_thickness (min 0.15mm)))
+
+# --- M1 (Mahmoud): net-class width floors, as delivered in circuit.kicad_dru
+(rule "width VBAT_BRANCH"
+    (condition "A.NetClass == 'VBAT_BRANCH'")
+    (constraint track_width (min 1.13mm)))
+(rule "width MOTOR"
+    (condition "A.NetClass == 'MOTOR'")
+    (constraint track_width (min 0.26mm)))
+(rule "width BUCK_SW"
+    (condition "A.NetClass == 'BUCK_SW'")
+    (constraint track_width (min 0.56mm)))
+
+# --- M4 (Ezz): RF pair keeps its designed spacing
+(rule "RF pair to anything"
+    (condition "A.NetName == '/M4 BLE + Connectors/RF_P' || A.NetName == '/M4 BLE + Connectors/RF_N'")
+    (constraint clearance (min 0.2mm)))
+
+# --- M2 (Gehad): J201 USB-C footprint's own holes / window (as delivered for J1)
+(rule "own holes of J201 (0 mm)"
+    (condition "A.memberOfFootprint('J201') && B.memberOfFootprint('J201')")
+    (constraint hole_clearance (min 0mm)))
+(rule "own window of J201 (0.2 mm)"
+    (condition "A.memberOfFootprint('J201') && B.memberOfFootprint('J201')")
+    (constraint edge_clearance (min 0.2mm)))
+
+# --- Team 6 board minimums (contract 0.2 / 0.2, vias 0.3 / 0.6) everywhere OUTSIDE M2_FINE. KiCad's board-setup minimums
+# are a floor custom rules cannot relax, so the floor is M2's 0.10 and these rules carry the 0.2 for the rest of the board.
+(rule "Team 6 min track width"
+    (condition "A.Type == 'Track' && !A.enclosedByArea('M2_FINE')")
+    (constraint track_width (min 0.2mm)))
+(rule "Team 6 min clearance"
+    (condition "!A.enclosedByArea('M2_FINE') && !B.enclosedByArea('M2_FINE')")
+    (constraint clearance (min 0.2mm)))
+(rule "Team 6 min via"
+    (condition "A.Type == 'Via' && !A.enclosedByArea('M2_FINE')")
+    (constraint hole_size (min 0.3mm))
+    (constraint via_diameter (min 0.6mm)))
+
+# --- board-wide GND pour: 0.25 mm from other copper (M4's pour value, keeps M4's CPWG gaps), 0.2 mm inside M2 (M2's own
+# pour value). The pour's own clearance is 0 so these rules decide.
+(rule "GND pour clearance"
+    (condition "A.Type == 'Zone' && A.NetName == 'GND' && !B.enclosedByArea('M2_FINE')")
+    (constraint clearance (min 0.25mm)))
+(rule "GND pour clearance in M2"
+    (condition "A.Type == 'Zone' && A.NetName == 'GND' && B.enclosedByArea('M2_FINE')")
+    (constraint clearance (min 0.2mm)))
+
+# --- KNOWN WEAKNESS (Ezz, 11 Dec 2026): M2's delivered routing uses 0.10 mm tracks / gaps and 0.4/0.2 mm vias.
+# Kept as delivered; allowed ONLY inside the M2_FINE rule area (M2 block outline). 0.10/0.10 = JLC's 2-layer minimum
+# (jlcpcb.com/capabilities/pcb-capabilities: "1- and 2-layer: 0.10 / 0.10 mm"), so there is no margin. Gehad asked to widen.
+(rule "M2_FINE track width"
+    (condition "A.Type == 'Track' && A.enclosedByArea('M2_FINE')")
+    (constraint track_width (min 0.1mm)))
+(rule "M2_FINE clearance"
+    (condition "A.enclosedByArea('M2_FINE') || B.enclosedByArea('M2_FINE')")
+    (constraint clearance (min 0.1mm)))
+(rule "M2_FINE vias"
+    (condition "A.Type == 'Via' && A.enclosedByArea('M2_FINE')")
+    (constraint hole_size (min 0.2mm))
+    (constraint via_diameter (min 0.4mm))
+    (constraint annular_width (min 0.1mm)))

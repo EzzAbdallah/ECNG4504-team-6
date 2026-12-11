@@ -1,0 +1,27 @@
+read  32 parts from M1 Mahmoud  (m1_bom.csv)
+read  34 parts from M2 Gehad  (m2_bom.csv)
+read  38 parts from M4 Ezz  (member4_bom.csv)
+
+main board parts kept: 99 (96 fitted, 3 DNP), 5 removed by merge, 45 JLCPCB BOM lines, 45 unique LCSC numbers
+written: BOM_master_full.csv, BOM_JLCPCB.csv
+
+CHECK REPORT
+  - M1 Mahmoud: row for U102,U103 has shifted columns (unquoted comma?) - LCSC read as '8', recovered C141517. Fix the CSV before uploading.
+  - fixed by the merge: J101 (M1 Mahmoud) value XT30UPB-M, mpn XT30UPB-M, manufacturer Changzhou Amass Elec, lcsc C428721
+  - fixed by the merge: U102 (M1 Mahmoud) mpn TB6612FNG(O,C,8,EL)
+  - fixed by the merge: U103 (M1 Mahmoud) mpn TB6612FNG(O,C,8,EL)
+  - fixed by the merge: J1 (M2 Gehad) lcsc C3025063
+  - fixed by the merge: R1 (M2 Gehad) value 5.1k, lcsc C23186, mpn 0603WAF5101T5E, manufacturer UNI-ROYAL(Uniroyal Elec)
+  - fixed by the merge: R2 (M2 Gehad) value 5.1k, lcsc C23186, mpn 0603WAF5101T5E, manufacturer UNI-ROYAL(Uniroyal Elec)
+  - fixed by the merge: R3 (M2 Gehad) value 10k, lcsc C25804, mpn 0603WAF1002T5E, manufacturer UNI-ROYAL(Uniroyal Elec)
+  - fixed by the merge: R4 (M2 Gehad) value 1k, lcsc C21190, mpn 0603WAF1001T5E, manufacturer UNI-ROYAL(Uniroyal Elec)
+  - fixed by the merge: R5 (M2 Gehad) value 1k, lcsc C21190, mpn 0603WAF1001T5E, manufacturer UNI-ROYAL(Uniroyal Elec)
+  - fixed by the merge: R6 (M2 Gehad) value 1k, lcsc C21190, mpn 0603WAF1001T5E, manufacturer UNI-ROYAL(Uniroyal Elec)
+  - fixed by the merge: R7 (M2 Gehad) value 1k, lcsc C21190, mpn 0603WAF1001T5E, manufacturer UNI-ROYAL(Uniroyal Elec)
+  - removed by merge: J106 (M1 Mahmoud, 2x6 2.54mm header)
+  - removed by merge: J3 (M2 Gehad, YXY-PZ2.54-1X8PIN-DIP)
+  - removed by merge: J4 (M2 Gehad, YXY-PZ2.54-1X8PIN-DIP)
+  - removed by merge: J5 (M2 Gehad, YXY-PZ2.54-1X5PIN-DIP)
+  - removed by merge: J6 (M2 Gehad, YXY-PZ2.54-1X6PIN-DIP)
+  - BOM_JLCPCB.csv = copy of team6_main_board/BOM_JLCPCB.csv (final: 45 lines, 96 parts)
+  - sensor board (M3, own PCB): BOM_JLCPCB_sensor_board.csv = copy of team6_sensor_board/BOM_JLCPCB.csv (14 lines, 57 parts); BOM_team_all_boards.csv = both boards

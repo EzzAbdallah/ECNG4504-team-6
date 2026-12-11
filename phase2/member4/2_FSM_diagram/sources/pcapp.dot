@@ -1,0 +1,25 @@
+digraph pcapp {
+    graph [fontname="DejaVu Sans", fontsize=11, nodesep=0.45, ranksep=0.55, pad=0.3, labeljust=l];   node  [fontname="DejaVu Sans", fontsize=10, shape=box, style="rounded,filled", fillcolor="#EEEDFE", color="#534AB7", penwidth=1.1];   edge  [fontname="DejaVu Sans", fontsize=8.5, color="#555555", arrowsize=0.7]; 
+  label="Level 3 - PC app FSM (maze_viewer.py + ble_link.py over the HM-10, 9600 baud UART on the car side)\n "; labelloc=t; fontsize=14;
+  rankdir=LR;
+  node [fillcolor="#E6F1FB", color="#185FA5"];
+  s [shape=circle, label="", width=0.25, style=filled, fillcolor="#333333"];
+  SCAN [label="CONNECTING\nscan for HMSoft,\nconnect to FFE1 (3 tries)"];
+  WAITP [label="WAITING\nsend M; show\n'Car READY - press r'"];
+  LIVE [label="LIVE_EXPLORE\ndraw P (car) and\nN (nodes) as they come"];
+  MAPR [label="MAP_RECEIVED\nsave PNG + HTML,\ndraw learned map"];
+  SOLVP [label="LIVE_SOLVE\ndraw route + green trail,\nshow STEP k/n"];
+  DONEP [label="SOLVED\nsave maze_solution_*.txt,\nshow time"];
+  END [label="CLOSED\nsave log + live PNG", fillcolor="#F1EFE8", color="#5F5E5A"];
+  s -> SCAN [label="run_viewer_ble.bat"];
+  SCAN -> WAITP [label="BLE connected"];
+  SCAN -> END [label="3 failures"];
+  WAITP -> LIVE [label="key r → send R\n(STARTING,explore)"];
+  WAITP -> MAPR [label="car already done:\nMAP block arrives"];
+  LIVE -> MAPR [label="MAP,BEGIN … MAP,END"];
+  MAPR -> SOLVP [label="key g → send G\n(ROUTE, ACTIONS)"];
+  SOLVP -> DONEP [label="PATH, SOLVED,ms"];
+  DONEP -> SOLVP [label="car put back,\nkey g"];
+  {LIVE SOLVP} -> WAITP [label="key x → send X", style=dashed];
+  {WAITP LIVE MAPR SOLVP DONEP} -> END [label="window closed /\nlink lost", style=dashed, color="#A32D2D"];
+}

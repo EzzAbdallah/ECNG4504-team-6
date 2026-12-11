@@ -1,0 +1,31 @@
+digraph mission {
+    graph [fontname="DejaVu Sans", fontsize=11, nodesep=0.45, ranksep=0.55, pad=0.3, labeljust=l];   node  [fontname="DejaVu Sans", fontsize=10, shape=box, style="rounded,filled", fillcolor="#EEEDFE", color="#534AB7", penwidth=1.1];   edge  [fontname="DejaVu Sans", fontsize=8.5, color="#555555", arrowsize=0.7]; 
+  label="Level 1 - Car mission FSM (explore_solve_any_v2)   ·   blue = BLE command from the PC   ·   green = BLE message sent by the car\n "; labelloc=t; fontsize=14;
+  rankdir=LR;
+  start [shape=circle, label="", width=0.25, style=filled, fillcolor="#333333"];
+  IDLE  [label="IDLE\n(WAIT_START, not armed)\nmotors off"];
+  ARM_E [label="ARMED\n(WAIT_START, armed)\n2 s countdown"];
+  EXPL  [label="EXPLORING\nmotion FSM runs\nDFS: unexplored exit L > S > R\nelse BFS to nearest open junction", fillcolor="#E1F5EE", color="#0F6E56"];
+  RET   [label="RETURNING\nevery line driven\nDijkstra back to S", fillcolor="#E1F5EE", color="#0F6E56"];
+  MAP   [label="MAP_READY\n(FINISHED in start circle)\nmotors off"];
+  ARM_S [label="ARMED_SOLVE\n(WAIT_START, armed)\n2 s countdown"];
+  SOLV  [label="SOLVING\nreplay one action per node\n(plan from Dijkstra on learned map)", fillcolor="#FAEEDA", color="#854F0B"];
+  DONE  [label="SOLVED\n(FINISHED on finish circle)\nmotors off"];
+  STOP  [label="STOPPED\n(FINISHED)\nmotors off", fillcolor="#FCEBEB", color="#A32D2D"];
+  start -> IDLE [label="power-on / RESET"];
+  IDLE -> IDLE [label=<<font color="#0F6E56">READY (every 2 s)</font>>];
+  IDLE -> ARM_E [label=<<font color="#185FA5"><b>R</b></font> / <font color="#0F6E56">STARTING,explore</font>>];
+  ARM_E -> EXPL [label="2 s elapsed\nleave start circle"];
+  EXPL -> EXPL [label=<finish circle: record goal,<br/>reverse out, U-turn<br/><font color="#0F6E56">P (4/s), N, NAME per node</font>>];
+  EXPL -> RET [label="no unexplored\nexit left"];
+  RET -> MAP [label=<start circle reached<br/><font color="#0F6E56">MAP,BEGIN … MAP,END</font>>];
+  EXPL -> MAP [label="node limit (40) reached\n(warning, map may be partial)", style=dashed];
+  MAP -> ARM_S [label=<<font color="#185FA5"><b>G</b></font> (finish known)<br/><font color="#0F6E56">ROUTE, ACTIONS</font>>];
+  ARM_S -> SOLV [label="2 s elapsed"];
+  SOLV -> SOLV [label=<each node: next action<br/><font color="#0F6E56">STEP,k,n,node,action</font>>];
+  SOLV -> DONE [label=<finish circle<br/><font color="#0F6E56">ROUTE, ACTIONS, PATH, SOLVED,ms</font>>];
+  DONE -> ARM_S [label=<car put back, <font color="#185FA5"><b>G</b></font>>];
+  {EXPL RET SOLV ARM_E ARM_S} -> STOP [label=<<font color="#185FA5"><b>X</b></font>>, color="#A32D2D", style=dashed];
+  STOP -> ARM_S [label=<<font color="#185FA5"><b>G</b></font> (if finish known)>, style=dashed];
+  MAP -> MAP [label=<<font color="#185FA5"><b>M</b></font> → <font color="#0F6E56">MAP block again</font>>];
+}

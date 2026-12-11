@@ -1,0 +1,3 @@
+(sym_lib_table
+  (lib (name "team6_m4")(type "KiCad")(uri "${KIPRJMOD}/team6_m4.kicad_sym")(options "")(descr "Member 4 custom symbols"))
+)

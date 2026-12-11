@@ -1,0 +1,4 @@
+(sym_lib_table
+	(version 7)
+	(lib (name "team6_sensor")(type "KiCad")(uri "${KIPRJMOD}/libs/team6_sensor.kicad_sym")(options "")(descr "Team 6 sensor board"))
+)

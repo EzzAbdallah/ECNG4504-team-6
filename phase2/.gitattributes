@@ -1,0 +1,2 @@
+# JLC rejects CRLF CPL/BOM files: keep CSVs LF on every checkout
+*.csv text eol=lf

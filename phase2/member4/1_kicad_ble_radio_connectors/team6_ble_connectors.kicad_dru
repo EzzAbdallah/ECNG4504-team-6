@@ -1,0 +1,56 @@
+(version 1)
+# JLCPCB standard 2-layer, 1.6 mm FR-4, 1 oz - manufacturing floor.
+# Source: jlcpcb.com/capabilities/pcb-capabilities (read 2026-12-10). Where Team 6 set a stricter
+# value (contract: track/space >= 0.2, vias 0.3/0.6) the board setup carries it; these rules only
+# guarantee that nothing on the board is below what JLC can make.
+# Project (board setup) rules are stricter: track 0.25, clearance 0.2, copper-edge 0.5.
+
+# --- copper ---
+(rule "JLC min track width"            # page: 1-2 layer 0.10/0.10 mm; we keep 0.127 (5 mil) as floor
+    (condition "A.Type == 'track'")
+    (constraint track_width (min 0.127mm)))
+(rule "JLC min clearance"
+    (constraint clearance (min 0.127mm)))
+(rule "JLC copper to board edge"       # page: routed edge >= 0.2 mm; Team 6 floor 0.3
+    (constraint edge_clearance (min 0.3mm)))
+
+# --- vias ---
+(rule "JLC via size"                   # page: min 0.15/0.25, preferred hole 0.2; < 0.45 dia costs more; Team 6 uses 0.3/0.6
+    (condition "A.Type == 'via'")
+    (constraint hole_size (min 0.3mm))
+    (constraint via_diameter (min 0.6mm)))
+(rule "JLC via annular ring"           # page: via diameter 0.1 (0.15 preferred) larger than hole
+    (condition "A.Type == 'via'")
+    (constraint annular_width (min 0.075mm)))
+(rule "JLC via hole-to-hole"           # page: Via Hole-to-Hole Spacing 0.2 mm
+    (condition "A.Type == 'via' && B.Type == 'via'")
+    (constraint hole_to_hole (min 0.2mm)))
+
+# --- plated / non-plated holes ---
+(rule "JLC PTH annular ring"           # page: 2-layer 1 oz absolute minimum 0.18, recommended 0.25
+    (condition "A.Type == 'pad' && A.Pad_Type == 'Through-hole'")
+    (constraint annular_width (min 0.18mm)))
+(rule "JLC pad hole-to-hole"           # page: Pad Hole-to-Hole Spacing 0.45 mm
+    (condition "A.Type == 'pad' && B.Type == 'pad'")
+    (constraint hole_to_hole (min 0.45mm)))
+(rule "JLC NPTH min"                   # page: Min. Non-plated holes 0.50 mm
+    (condition "A.Type == 'pad' && A.Pad_Type == 'NPTH, mechanical'")
+    (constraint hole_size (min 0.5mm)))
+(rule "JLC hole to copper"
+    (constraint hole_clearance (min 0.2mm)))
+
+# --- silkscreen ---
+(rule "JLC silk to pad"                # page: Pad To Silkscreen 0.15 mm
+    (layer "?.Silkscreen")
+    (condition "B.Type == 'pad'")
+    (constraint silk_clearance (min 0.15mm)))
+(rule "JLC silk text"                  # page: min text height 1.0 mm, line width >= 0.15 mm
+    (layer "?.Silkscreen")
+    (condition "A.Type == 'text' || A.Type == 'field'")
+    (constraint text_height (min 1.0mm))
+    (constraint text_thickness (min 0.15mm)))
+
+# --- RF corner (Member 4): keep the 50-ohm CPWG gap and the RF pair spacing at what was designed ---
+(rule "RF pair to anything"
+    (condition "A.NetName == '/RF_P' || A.NetName == '/RF_N'")
+    (constraint clearance (min 0.2mm)))

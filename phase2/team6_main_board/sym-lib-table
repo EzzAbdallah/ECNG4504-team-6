@@ -1,0 +1,6 @@
+(sym_lib_table
+  (version 7)
+  (lib (name "team6_m4")(type "KiCad")(uri "${KIPRJMOD}/libs/team6_m4.kicad_sym")(options "")(descr "M4 custom symbols"))
+  (lib (name "custom")(type "KiCad")(uri "${KIPRJMOD}/libs/custom.kicad_sym")(options "")(descr "M1 custom symbols"))
+  (lib (name "power_gen")(type "KiCad")(uri "${KIPRJMOD}/libs/power_gen.kicad_sym")(options "")(descr "M1 power symbols"))
+)

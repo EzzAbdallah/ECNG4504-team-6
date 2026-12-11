@@ -1,0 +1,373 @@
+{
+    "$schema": "https://schemas.kicad.org/erc.v1.json",
+    "coordinate_units": "mm",
+    "date": "2026-12-10T22:30:30",
+    "ignored_checks": [
+        {
+            "description": "Four connection points are joined together",
+            "key": "four_way_junction"
+        },
+        {
+            "description": "SPICE model issue",
+            "key": "simulation_model_issue"
+        },
+        {
+            "description": "Assigned footprint doesn't match footprint filters",
+            "key": "footprint_filter"
+        }
+    ],
+    "included_severities": [
+        "error",
+        "warning",
+        "exclusion"
+    ],
+    "kicad_version": "10.0.5",
+    "sheets": [
+        {
+            "path": "/",
+            "uuid_path": "/e4e810ba-abf8-45d7-aaf9-4f8287de7ff4",
+            "violations": [
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'S_FL'",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 1.2192
+                            },
+                            "uuid": "f1c4cebf-d93a-40f2-a86a-ece31c17ae1d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'S_L'",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 1.2446
+                            },
+                            "uuid": "cce602da-82bc-4b5b-b302-fe3fd7a9e5b2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'S_C'",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 1.27
+                            },
+                            "uuid": "08df7d46-d3bc-40bc-8bdf-62198320d41b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'S_R'",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 1.2954
+                            },
+                            "uuid": "48921d9a-2166-4900-b28c-f50dd896bb1e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'S_FR'",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 1.3208
+                            },
+                            "uuid": "acc17831-c3bf-452e-ad57-bb972db3bb58"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'ENC_L_A'",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 1.6256
+                            },
+                            "uuid": "30c9e490-1efa-4b83-a508-c0a3e82320a7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'ENC_L_B'",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 1.651
+                            },
+                            "uuid": "03b8f446-75f7-4997-a174-f449c9540553"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'ENC_R_A'",
+                            "pos": {
+                                "x": 0.9144,
+                                "y": 1.6256
+                            },
+                            "uuid": "16e6dba0-b1dd-454f-b878-4a396bb3a7f9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "description": "Label connected to only one pin",
+                    "items": [
+                        {
+                            "description": "Global Label 'ENC_R_B'",
+                            "pos": {
+                                "x": 0.9144,
+                                "y": 1.651
+                            },
+                            "uuid": "afffcaef-dac4-4de0-aa35-2831c924a926"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "isolated_pin_label"
+                },
+                {
+                    "comment": "contract net, connects at merge",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'S_FL'",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 1.2192
+                            },
+                            "uuid": "f1c4cebf-d93a-40f2-a86a-ece31c17ae1d"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "contract net, connects at merge",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'S_L'",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 1.2446
+                            },
+                            "uuid": "cce602da-82bc-4b5b-b302-fe3fd7a9e5b2"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "contract net, connects at merge",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'S_C'",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 1.27
+                            },
+                            "uuid": "08df7d46-d3bc-40bc-8bdf-62198320d41b"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "contract net, connects at merge",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'S_R'",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 1.2954
+                            },
+                            "uuid": "48921d9a-2166-4900-b28c-f50dd896bb1e"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "contract net, connects at merge",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'S_FR'",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 1.3208
+                            },
+                            "uuid": "acc17831-c3bf-452e-ad57-bb972db3bb58"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "contract net, connects at merge",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'ENC_L_A'",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 1.6256
+                            },
+                            "uuid": "30c9e490-1efa-4b83-a508-c0a3e82320a7"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "contract net, connects at merge",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'ENC_L_B'",
+                            "pos": {
+                                "x": 0.4064,
+                                "y": 1.651
+                            },
+                            "uuid": "03b8f446-75f7-4997-a174-f449c9540553"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "contract net, connects at merge",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'ENC_R_A'",
+                            "pos": {
+                                "x": 0.9144,
+                                "y": 1.6256
+                            },
+                            "uuid": "16e6dba0-b1dd-454f-b878-4a396bb3a7f9"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "contract net, connects at merge",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'ENC_R_B'",
+                            "pos": {
+                                "x": 0.9144,
+                                "y": 1.651
+                            },
+                            "uuid": "afffcaef-dac4-4de0-aa35-2831c924a926"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "contract net, connects at merge",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'BLE_RX5'",
+                            "pos": {
+                                "x": 1.2954,
+                                "y": 0.5334
+                            },
+                            "uuid": "443dff41-d23e-434e-bc69-bc9beba7c98f"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "contract net, connects at merge",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'BLE_TX5'",
+                            "pos": {
+                                "x": 1.7907,
+                                "y": 0.5334
+                            },
+                            "uuid": "4dff5676-5345-4cff-bc58-468e05b4f1eb"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                },
+                {
+                    "comment": "contract net, connects at merge",
+                    "description": "Global label only appears once in the schematic",
+                    "excluded": true,
+                    "items": [
+                        {
+                            "description": "Global Label 'BLE_STATE'",
+                            "pos": {
+                                "x": 2.286,
+                                "y": 0.5334
+                            },
+                            "uuid": "92df577b-c8a0-4c45-89ec-b8b94c7f2dbd"
+                        }
+                    ],
+                    "severity": "warning",
+                    "type": "single_global_label"
+                }
+            ]
+        }
+    ],
+    "source": "team6_ble_connectors.kicad_sch"
+}

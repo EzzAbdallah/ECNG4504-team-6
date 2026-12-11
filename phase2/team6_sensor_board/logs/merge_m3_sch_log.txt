@@ -1,0 +1,10 @@
+F4: D1-D5 -> team6_sensor:IR26-21C_ReverseMount, Q1-Q5 -> team6_sensor:PT26-21C_ReverseMount (top side, lens through 2.5 mm NPTH)
+F2: Q1-Q5 -> team6_sensor:Q_Photo_NPN_EC (pin 1 E, pin 2 C); Device:Q_Photo_NPN_CE removed
+F1: RV1-RV5 footprint -> Potentiometer_SMD:Potentiometer_Bourns_3314J_Vertical
+F6: text '220 Ohm current limiting resistor' -> '330 Ohm current limiting resistor' (1x)
+F6: text '1x LM339 + 1x LM393' -> '1x LM339 + 1x LM397' (1x)
+F6: text 'LM339 / LM393' -> 'LM339 / LM397' (1x)
+F6: label '5V' -> '+5V' (18x, same net)
+F6: title block 'ECNG4504 Team 6 – Sensor Board' rev 1
+F6: rules = Team 6 contract (track/space 0.2, via 0.3/0.6, edge 0.3) + JLC rules from M4's .kicad_dru
+libraries: symbol team6_sensor; footprints ['Capacitor_SMD', 'Connector_JST', 'Fiducial', 'LED_SMD', 'MountingHole', 'Package_SO', 'Package_TO_SOT_SMD', 'Potentiometer_SMD', 'Resistor_SMD', 'team6_sensor']
