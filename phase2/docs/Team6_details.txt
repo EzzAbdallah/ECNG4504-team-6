@@ -1,0 +1,7 @@
+ECNG4504 Embedded Systems for Wireless Communications - Fall 2026
+Team number: 6
+
+Member 1 - Mahmoud Fahmy        - ID 900212575 - mahmoud_fahmy@aucegypt.edu
+Member 2 - Gehad Aboulmagd      - ID 900212046 - Gehad-A@aucegypt.edu
+Member 3 - Abdel Rahman El Helw - ID 900233573 - abdelrahmanelhelw@aucegypt.edu
+Member 4 - Ezzeldin Sedky       - ID 900232428 - ezzeldinsedky@aucegypt.edu

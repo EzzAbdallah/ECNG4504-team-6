@@ -27,6 +27,7 @@ The quote page only: "Save to cart" was not pressed. Placement was checked in JL
 | `team6_sensor_board/` | The M3 sensor board with merge fixes. Contents: KiCad project, gerbers, BOM/CPL, renders, PDFs, `jlc_upload/`, `SENSOR_BOARD_REPORT.md/.pdf`, `M3_AUDIT_step1.md/.pdf`, datasheet figures |
 | `member4/` | Member 4's block (BLE radio CC2541 + PCB antenna, LDO, level shifters, connectors). Also: the FSM sources, the BOM master and merge script (`3_BOM/`, including `BOM_team_all_boards.csv`), the car outline sheet (`4_outline/`), and the design report |
 | `docs/` | `Team6_Full_System_FSM.pdf` (full-system FSM of the submitted firmware), `Team6_Phase2_Contributions.docx`, `jlc_screenshots/` (JLC quote, parts and placement-preview screenshots) |
+| `docs/Team6_details.txt` | Team details: team number, names, IDs, emails |
 | `Team6_Main_Board.zip`, `Team6_Sensor_Board.zip` | One-file packages of each board folder |
 
 ## Team
